@@ -18,6 +18,12 @@ Drafts I compared before choosing:
    itself to a nightlight, and the cheese makes the demotion
    concrete. It reads exactly like a message a family would
    screenshot, and it stays squeaky clean.
+
+Revision pass: "happens to contain cheese" beat "with cheese
+inside" on rhythm - the shrug in "happens to" is the fridge
+giving up on dignity, which is the family-chat voice. I also
+confirmed the line never names who opened the door; the whole
+family knows, and that restraint is part of the comedy.
 """
 
 import os
@@ -30,6 +36,7 @@ LINE = (
 
 
 def main() -> None:
+    assert LINE.strip() == LINE, "no surrounding whitespace"
     assert "\n" not in LINE
     assert LINE.endswith(".")
     assert 1 <= len(LINE) <= 180, f"{len(LINE)} chars outside the gate"
